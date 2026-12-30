@@ -70,7 +70,7 @@ API de comércio eletrônico em Java 17 e Spring Boot, com catálogo paginado, p
 | Pós-graduação em Engenharia de Software | Faculdade Metropolitana | ago. de 2026 |
 | Pós-graduação em Administração de Banco de Dados | Faculdade Metropolitana | ago. de 2025 |
 | Pós-graduação em Ciência de Dados e Big Data Analytics | Faculdade Metropolitana | ago. de 2025 |
-| Análise e Desenvolvimento de Sistemas | Estácio | fev. de 2024 |
+| Análise e Desenvolvimento de Sistemas | Estácio | abr. de 2024 |
 
 ## Certificados
 
@@ -82,6 +82,21 @@ API de comércio eletrônico em Java 17 e Spring Boot, com catálogo paginado, p
 | Santander Bootcamp 2023, Backend Java, DIO | set. de 2023 | 88 h |
 | HTML5, CSS, JavaScript e PHP, Estácio | ago. de 2023 | 170 h |
 | Formação Java Developer, DIO | jul. de 2023 | 76 h |
+
+<details>
+<summary><strong>Ver os cursos de base</strong></summary>
+<br>
+
+| Curso | Emissão | Carga horária |
+| :--- | :--- | :--- |
+| Programação Orientada a Objetos com Java, DIO | ago. de 2023 | 13 h |
+| [Programação em C do básico ao avançado](https://ude.my/UC-e22832ad-786a-446d-818c-165779d587ed), Geek University | nov. de 2022 | 24 h |
+| Git e GitHub Essencial para o Desenvolvedor, Geek University | set. de 2022 | 12,5 h |
+| [Arquitetura de Redes](https://ude.my/UC-e4f228dd-cbbb-4289-874d-a9be01885b8d), Udemy | fev. de 2022 | 20,5 h |
+| [Manutenção de Computadores](https://ude.my/UC-adc0f431-850b-42a7-9fa4-63b0565145b2), Udemy | jan. de 2022 | 27 h |
+| [Linux Completo para Usuário Comum ou Desenvolvedor](https://ude.my/UC-4a868555-546b-4218-8dd3-16359c4b3dca), Geek University | dez. de 2021 | 15,5 h |
+
+</details>
 
 ## Vamos conversar
 
