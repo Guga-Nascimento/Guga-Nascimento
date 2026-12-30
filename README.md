@@ -2,7 +2,7 @@
 
 Faço sistemas diferentes conversarem: loja virtual, ERP, banco de dados e automações. A animação acima resume um caso real. O pedido estava pago na loja e não chegava ao ERP. Segui o caminho dele da resposta da API até o banco, encontrei a falha no mapeamento da forma de pagamento e conferi a entrada do primeiro pedido depois da correção.
 
-**Busco uma posição de desenvolvedor pleno em integrações, ERP ou back-end.** Moro em Ribeirão Preto, SP.
+**Busco uma posição de desenvolvedor pleno ou sênior em integrações, ERP ou back-end.** Moro em Ribeirão Preto, SP.
 
 [**LinkedIn**](https://www.linkedin.com/in/guga-nascimento) &nbsp;|&nbsp; [**guganascimento001@gmail.com**](mailto:guganascimento001@gmail.com)
 
@@ -11,7 +11,7 @@ Faço sistemas diferentes conversarem: loja virtual, ERP, banco de dados e autom
 **Citel, desenvolvimento de integrações**, set. de 2026 – o momento
 <br>Integro ERP e e-commerce: produtos, preços, estoque, pedidos e cancelamentos. Trabalho com n8n, JavaScript, APIs e SQL.
 
-**Consultoria, projetos TOTVS Datasul**, até 2025
+**Consultoria, projetos TOTVS Datasul**, mai. de 2022 – dez. de 2025
 <br>Desenvolvi em Progress OpenEdge, com telas em Angular e PO-UI. Entreguei de ponta a ponta a integração entre uma plataforma de cadastro de materiais e o Datasul.
 
 ## Problemas que já resolvi
@@ -25,7 +25,7 @@ Faço sistemas diferentes conversarem: loja virtual, ERP, banco de dados e autom
 
 ## Tecnologias e onde usei cada uma
 
-<p><img src="assets/tecnologias.svg" width="100%" alt="ERP corporativo, em produção até 2025: Progress OpenEdge, TOTVS Datasul, PO-UI e Angular. Integrações, em produção hoje: n8n, JavaScript, APIs REST e SQL. Aplicações web, em produto próprio: TypeScript, React, Fastify, PostgreSQL e Docker. Back-end Java, em projetos e formação: Java 17, Spring Boot, JPA, OAuth2 e JWT."></p>
+<p><img src="assets/tecnologias.svg" width="100%" alt="ERP corporativo, em produção de 2022 a 2025: Progress OpenEdge, TOTVS Datasul, PO-UI e Angular. Integrações, em produção hoje: n8n, JavaScript, APIs REST e SQL. Aplicações web, em produto próprio: TypeScript, React, Fastify, PostgreSQL e Docker. Back-end Java, no trabalho e em projetos: Java 17, Spring Boot, JPA, OAuth2 e JWT."></p>
 
 ## Projetos
 
@@ -53,6 +53,16 @@ ERP para construtoras, do orçamento ao pagamento. O gestor compara cotações, 
 
 *Funciona em ambiente local. O código é privado, e as telas usam dados fictícios.*
 
+### Monitoramento de integrações
+
+API em Java e portal web para acompanhar pedidos entre plataformas e ERP. A equipe vê em que ponto cada integração parou, identifica a causa do erro e reprocessa o pedido sem mexer no banco.
+
+- **API em Java 17 e Spring Boot**, com autenticação JWT e uma permissão para cada perfil de usuário.
+- **Portal em React e TypeScript**, com login corporativo e telas diferentes por perfil.
+- **Testes automatizados** nas regras de negócio, nas rotas e nas permissões.
+
+*Projeto profissional. O código é privado.*
+
 ### Site da CasaDigitalRP
 
 Site da minha empresa de automação, do código à publicação. Comecei com HTML, CSS e JavaScript puros e depois migrei para Astro, TypeScript e Tailwind, com publicação automática na Cloudflare.
@@ -69,12 +79,12 @@ API de comércio eletrônico em Java 17 e Spring Boot, com catálogo paginado, p
 
 ## Formação acadêmica
 
-| Curso | Instituição | Conclusão |
+| Curso | Instituição | Período |
 | :--- | :--- | :--- |
-| Pós-graduação em Engenharia de Software | Faculdade Metropolitana | ago. de 2026 |
-| Pós-graduação em Administração de Banco de Dados | Faculdade Metropolitana | ago. de 2025 |
-| Pós-graduação em Ciência de Dados e Big Data Analytics | Faculdade Metropolitana | ago. de 2025 |
-| Análise e Desenvolvimento de Sistemas | Estácio | abr. de 2024 |
+| Pós-graduação em Engenharia de Software | Faculdade Metropolitana | set. de 2025 – set. de 2026 |
+| Pós-graduação em Administração de Banco de Dados | Faculdade Metropolitana | out. de 2024 – ago. de 2025 |
+| Pós-graduação em Ciência de Dados e Big Data Analytics | Faculdade Metropolitana | out. de 2024 – ago. de 2025 |
+| Análise e Desenvolvimento de Sistemas | Estácio | out. de 2021 – fev. de 2024 |
 
 ## Certificados
 
@@ -86,6 +96,8 @@ API de comércio eletrônico em Java 17 e Spring Boot, com catálogo paginado, p
 | Santander Bootcamp 2023, Backend Java, DIO | set. de 2023 | 88 h |
 | HTML5, CSS, JavaScript e PHP, Estácio | ago. de 2023 | 170 h |
 | Formação Java Developer, DIO | jul. de 2023 | 76 h |
+
+Também concluí a formação em Progress da InovAcademia, com 140 h.
 
 <details>
 <summary><strong>Ver os cursos de base</strong></summary>
