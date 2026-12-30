@@ -75,7 +75,7 @@ Site da minha empresa de automação, do código à publicação. Comecei com HT
 
 ### DSCommerce
 
-API de comércio eletrônico em Java 17 e Spring Boot, com catálogo paginado, pedidos, validação e acesso por perfil com OAuth2 e JWT. Desenvolvi durante a formação da DevSuperior.
+API de comércio eletrônico em Java 17 e Spring Boot 4, com catálogo paginado, pedidos, validação e acesso por perfil com OAuth2 e JWT. Tem 46 testes automatizados, que cobrem regras de negócio, validação e permissões. Desenvolvi durante a formação da DevSuperior.
 
 [Ver o código](https://github.com/Guga-Nascimento/DSCommerce)
 
