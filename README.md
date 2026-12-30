@@ -11,7 +11,7 @@ Faço sistemas diferentes conversarem: loja virtual, ERP, banco de dados e autom
 **Citel, desenvolvimento de integrações**, desde setembro de 2026
 <br>Integro ERP e e-commerce: produtos, preços, estoque, pedidos e cancelamentos. Trabalho com n8n, JavaScript, APIs e SQL.
 
-**Consultoria, projetos TOTVS Datasul**, de maio de 2022 a dezembro de 2025
+**Consultoria, projetos TOTVS Datasul**, até 2025
 <br>Desenvolvi em Progress OpenEdge, com telas em Angular e PO-UI. Entreguei de ponta a ponta a integração entre uma plataforma de cadastro de materiais e o Datasul.
 
 ## Problemas que já resolvi
@@ -25,7 +25,7 @@ Faço sistemas diferentes conversarem: loja virtual, ERP, banco de dados e autom
 
 ## Tecnologias e onde usei cada uma
 
-<p><img src="assets/tecnologias.svg" width="100%" alt="ERP corporativo, em produção de 2022 a 2025: Progress OpenEdge, TOTVS Datasul, PO-UI e Angular. Integrações, em produção hoje: n8n, JavaScript, APIs REST e SQL. Aplicações web, em produto próprio: TypeScript, React, Fastify, PostgreSQL e Docker. Back-end Java, em projetos e formação: Java 17, Spring Boot, JPA, OAuth2 e JWT."></p>
+<p><img src="assets/tecnologias.svg" width="100%" alt="ERP corporativo, em produção até 2025: Progress OpenEdge, TOTVS Datasul, PO-UI e Angular. Integrações, em produção hoje: n8n, JavaScript, APIs REST e SQL. Aplicações web, em produto próprio: TypeScript, React, Fastify, PostgreSQL e Docker. Back-end Java, em projetos e formação: Java 17, Spring Boot, JPA, OAuth2 e JWT."></p>
 
 ## Projetos
 
@@ -65,7 +65,6 @@ API de comércio eletrônico em Java 17 e Spring Boot, com catálogo paginado, p
 
 ## Formação
 
-- Pós-graduação em Engenharia de Software, Faculdade Metropolitana, 2025 a 2026
 - Pós-graduação em Administração de Banco de Dados, Faculdade Metropolitana, 2025
 - Pós-graduação em Ciência de Dados e Big Data Analytics, Faculdade Metropolitana, 2025
 - Análise e Desenvolvimento de Sistemas, Estácio, 2024
