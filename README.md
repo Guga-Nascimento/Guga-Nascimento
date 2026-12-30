@@ -8,7 +8,7 @@ Faço sistemas diferentes conversarem: loja virtual, ERP, banco de dados e autom
 
 ## Experiência
 
-**Citel, desenvolvimento de integrações**, desde setembro de 2026
+**Citel, desenvolvimento de integrações**, set. de 2026 – o momento
 <br>Integro ERP e e-commerce: produtos, preços, estoque, pedidos e cancelamentos. Trabalho com n8n, JavaScript, APIs e SQL.
 
 **Consultoria, projetos TOTVS Datasul**, até 2025
@@ -63,11 +63,25 @@ API de comércio eletrônico em Java 17 e Spring Boot, com catálogo paginado, p
 
 [Ver o código](https://github.com/Guga-Nascimento/DSCommerce)
 
-## Formação
+## Formação acadêmica
 
-- Pós-graduação em Administração de Banco de Dados, Faculdade Metropolitana, 2025
-- Pós-graduação em Ciência de Dados e Big Data Analytics, Faculdade Metropolitana, 2025
-- Análise e Desenvolvimento de Sistemas, Estácio, 2024
+| Curso | Instituição | Conclusão |
+| :--- | :--- | :--- |
+| Pós-graduação em Engenharia de Software | Faculdade Metropolitana | ago. de 2026 |
+| Pós-graduação em Administração de Banco de Dados | Faculdade Metropolitana | ago. de 2025 |
+| Pós-graduação em Ciência de Dados e Big Data Analytics | Faculdade Metropolitana | ago. de 2025 |
+| Análise e Desenvolvimento de Sistemas | Estácio | fev. de 2024 |
+
+## Certificados
+
+| Curso | Emissão | Carga horária |
+| :--- | :--- | :--- |
+| [Intensivão Progress](https://inovacademia.curseduca.pro/verify/0699613702f50fc12f0832d5b8b476b05974cda8), InovAcademia | nov. de 2025 | 8 h |
+| [Criando API REST no TOTVS Datasul](https://inovacademia.curseduca.pro/verify/10c95b4d00e81b90620f634a095f2dac6e4b0a13), InovAcademia | nov. de 2025 | 7 h |
+| Java Spring Professional, DevSuperior | fev. de 2024 | 120 h |
+| Santander Bootcamp 2023, Backend Java, DIO | set. de 2023 | 88 h |
+| HTML5, CSS, JavaScript e PHP, Estácio | ago. de 2023 | 170 h |
+| Formação Java Developer, DIO | jul. de 2023 | 76 h |
 
 ## Vamos conversar
 
