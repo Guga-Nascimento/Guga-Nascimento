@@ -1,47 +1,75 @@
-# Guga-Nascimento
+<p><img src="assets/capa.svg" width="100%" alt="Gustavo Nascimento, desenvolvedor de integrações, ERP e back-end. Animação: um pedido pago na loja falha no mapeamento da forma de pagamento, volta para uma nova tentativa e é registrado no ERP."></p>
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=FFD700&height=110&section=header"/>
+Faço sistemas diferentes conversarem: loja virtual, ERP, banco de dados e automações. A animação acima resume um caso real. O pedido estava pago na loja e não chegava ao ERP. Segui o caminho dele da resposta da API até o banco, encontrei a falha no mapeamento da forma de pagamento e conferi a entrada do primeiro pedido depois da correção.
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=FFD700&size=35&center=true&vCenter=true&width=1000&lines=Bem+vindo(a)!;Esse+é+meu+GitHub+Profile!)](https://git.io/typing-svg)
+**Busco uma posição de desenvolvedor pleno em integrações, ERP ou back-end.** Moro em Ribeirão Preto, SP.
 
-##  Status
+[**LinkedIn**](https://www.linkedin.com/in/guga-nascimento) &nbsp;|&nbsp; [**guganascimento001@gmail.com**](mailto:guganascimento001@gmail.com)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Guga-Nascimento&theme=transparent&bg_color=363636&border_color=FFD700&show_icons=true&icon_color=30A3DC&title_color=FFFFFF&text_color=FFFF00)
+## Experiência
 
-##  Gráfico de contribuições
+**Citel, desenvolvimento de integrações**, desde setembro de 2026
+<br>Integro ERP e e-commerce: produtos, preços, estoque, pedidos e cancelamentos. Trabalho com n8n, JavaScript, APIs e SQL.
 
-[![Alan's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Guga-Nascimento&bg_color=363636&color=fff&line=F0E68C&point=FFFF00&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+**Consultoria, projetos TOTVS Datasul**, de maio de 2022 a dezembro de 2025
+<br>Desenvolvi em Progress OpenEdge, com telas em Angular e PO-UI. Entreguei de ponta a ponta a integração entre uma plataforma de cadastro de materiais e o Datasul.
 
+## Problemas que já resolvi
 
+| Desafio | O que fiz |
+| :--- | :--- |
+| **Trocar uma integração legada por APIs** | Comparei os cadastros dos dois sistemas, simulei as alterações e liberei uma rotina por vez. |
+| **Impedir que um erro prenda a fila de pedidos** | Implementei intervalos e limites de tentativas, para a operação se recuperar de falhas temporárias. |
+| **Fazer dois sistemas concordarem sobre os dados** | Identifiquei campos definidos como número em um contrato e esperados como texto no outro, e apoiei a equipe parceira na correção. |
+| **Limpar imagens duplicadas de um catálogo** | Criei uma rotina que preserva a foto principal, separa os casos duvidosos para revisão e continua de onde parou. |
 
-##  Linguagens mais usadas
+## Tecnologias e onde usei cada uma
 
-![Top Langs](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=Guga-Nascimento&bg_color=363636&border_color=FFD700&title_color=FFD700&text_color=FFF)
+<p><img src="assets/tecnologias.svg" width="100%" alt="ERP corporativo, em produção de 2022 a 2025: Progress OpenEdge, TOTVS Datasul, PO-UI e Angular. Integrações, em produção hoje: n8n, JavaScript, APIs REST e SQL. Aplicações web, em produto próprio: TypeScript, React, Fastify, PostgreSQL e Docker. Back-end Java, em projetos e formação: Java 17, Spring Boot, JPA, OAuth2 e JWT."></p>
 
-## Habilidades em desenvolvimento!
+## Projetos
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-plain.svg" width="40" height="40"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"/>
+### Gestão de Obras
 
+ERP para construtoras, do orçamento ao pagamento. O gestor compara cotações, emite pedidos, mede contratos e acompanha o saldo de cada obra sem contar a mesma despesa duas vezes.
 
+<p><img src="assets/gestao-de-obras.png" width="100%" alt="Painel financeiro do Gestão de Obras com contas a pagar, pagamentos realizados e saldo das contas"></p>
 
+<details>
+<summary><strong>Ver a comparação de cotações e as decisões técnicas</strong></summary>
+<br>
 
+<p><img src="assets/comparativo-cotacoes.png" width="100%" alt="Comparativo de duas cotações de materiais com frete, desconto e prazo de entrega"></p>
 
+- Os dados de cada empresa ficam separados, e só pessoas autorizadas aprovam alterações.
+- Testei a recuperação: restaurei o backup em outro banco e conferi as 41 tabelas, os vínculos e os saldos.
+- Feito com TypeScript, React, Fastify, PostgreSQL, Docker e Playwright.
 
+</details>
 
-## Contribuições
+*Funciona em ambiente local. As telas usam dados fictícios.*
 
-[![Repo DIO Git GitHub](https://github-readme-stats.vercel.app/api/pin/?username=alexaleluia12&repo=dio-lab-open-source&bg_color=363636&border_color=FFD700&show_icons=true&icon_color=30A3DC&title_color=FFD700&text_color=FFF)](https://github.com/elidianaandrade/dio-lab-open-source)
+### Site da CasaDigitalRP
 
-## 🔗 Conecte-se Comigo
+Site da minha empresa de automação, do código à publicação. Comecei com HTML, CSS e JavaScript puros e depois migrei para Astro, TypeScript e Tailwind, com publicação automática na Cloudflare.
 
-[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guga-nascimento)
-[![Perfil DIO](https://img.shields.io/badge/-Meu%20Perfil%20na%20DIO-DC143C?style=for-the-badge)](https://web.dio.me/users/gustavorp192?tab=skills)
-[![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=)](https://github.com/Guga-Nascimento)
+<p><a href="https://casadigitalrp.com.br"><img src="assets/site-casadigitalrp.png" width="100%" alt="Página inicial do site da CasaDigitalRP"></a></p>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=FFD700&size=35&center=true&vCenter=true&width=1000&lines=Obrigado+pela+visita!;Volte+sempre...)](https://git.io/typing-svg)
+[Abrir o site](https://casadigitalrp.com.br) &nbsp;|&nbsp; [Ver o código](https://github.com/casadigitalrp-create/CasaDigitalRP)
 
+### DSCommerce
 
+API de comércio eletrônico em Java 17 e Spring Boot, com catálogo paginado, pedidos, validação e acesso por perfil com OAuth2 e JWT. Desenvolvi durante a formação da DevSuperior.
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=FFD700&height=100&section=footer"/>
+[Ver o código](https://github.com/Guga-Nascimento/DSCommerce)
 
+## Formação
+
+- Pós-graduação em Engenharia de Software, Faculdade Metropolitana, 2025 a 2026
+- Pós-graduação em Administração de Banco de Dados, Faculdade Metropolitana, 2025
+- Pós-graduação em Ciência de Dados e Big Data Analytics, Faculdade Metropolitana, 2025
+- Análise e Desenvolvimento de Sistemas, Estácio, 2024
+
+## Vamos conversar
+
+Se a sua equipe precisa de alguém que investigue a causa antes de propor a correção, me chame no [LinkedIn](https://www.linkedin.com/in/guga-nascimento) ou por [e-mail](mailto:guganascimento001@gmail.com).
