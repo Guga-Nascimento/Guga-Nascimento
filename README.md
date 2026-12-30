@@ -33,6 +33,10 @@ Faço sistemas diferentes conversarem: loja virtual, ERP, banco de dados e autom
 
 ERP para construtoras, do orçamento ao pagamento. O gestor compara cotações, emite pedidos, mede contratos e acompanha o saldo de cada obra sem contar a mesma despesa duas vezes.
 
+- **Dados de cada empresa isolados no próprio banco.** O PostgreSQL recusa o acesso a dados de outra empresa, mesmo que a API erre.
+- **Sem cobrança duplicada.** Se dois envios iguais chegam ao mesmo tempo, só um documento é criado.
+- **230 testes automatizados na API**, com casos de concorrência, permissões e isolamento entre empresas.
+
 <p><img src="assets/gestao-de-obras.png" width="100%" alt="Painel financeiro do Gestão de Obras com contas a pagar, pagamentos realizados e saldo das contas"></p>
 
 <details>
@@ -41,13 +45,13 @@ ERP para construtoras, do orçamento ao pagamento. O gestor compara cotações, 
 
 <p><img src="assets/comparativo-cotacoes.png" width="100%" alt="Comparativo de duas cotações de materiais com frete, desconto e prazo de entrega"></p>
 
-- Os dados de cada empresa ficam separados, e só pessoas autorizadas aprovam alterações.
+- Dois papéis de acesso: o administrador cadastra e aprova; o membro consulta. A regra vale na tela, na API e no banco.
 - Testei a recuperação: restaurei o backup em outro banco e conferi as 41 tabelas, os vínculos e os saldos.
 - Feito com TypeScript, React, Fastify, PostgreSQL, Docker e Playwright.
 
 </details>
 
-*Funciona em ambiente local. As telas usam dados fictícios.*
+*Funciona em ambiente local. O código é privado, e as telas usam dados fictícios.*
 
 ### Site da CasaDigitalRP
 
