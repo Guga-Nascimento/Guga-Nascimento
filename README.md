@@ -6,6 +6,32 @@ Faço sistemas diferentes conversarem: loja virtual, ERP, banco de dados e autom
 
 [**LinkedIn**](https://www.linkedin.com/in/guga-nascimento) &nbsp;|&nbsp; [**guganascimento001@gmail.com**](mailto:guganascimento001@gmail.com)
 
+## Projeto em destaque: Gestão de Obras
+
+ERP para construtoras, do orçamento ao pagamento. O gestor compara cotações, emite pedidos, mede contratos e acompanha o saldo de cada obra sem contar a mesma despesa duas vezes.
+
+- **Dados de cada empresa isolados no próprio banco.** O PostgreSQL recusa o acesso a dados de outra empresa, mesmo que a API erre.
+- **Sem cobrança duplicada.** Se dois envios iguais chegam ao mesmo tempo, só um documento é criado.
+- **230 testes automatizados na API**, com casos de concorrência, permissões e isolamento entre empresas.
+
+<p><a href="https://github.com/Guga-Nascimento/gestao-obras-erp"><img src="assets/gestao-de-obras.png" width="100%" alt="Painel financeiro do Gestão de Obras com contas a pagar, pagamentos realizados e saldo das contas"></a></p>
+
+<details>
+<summary><strong>Ver a comparação de cotações e as decisões técnicas</strong></summary>
+<br>
+
+<p><img src="assets/comparativo-cotacoes.png" width="100%" alt="Comparativo de duas cotações de materiais com frete, desconto e prazo de entrega"></p>
+
+- Dois papéis de acesso: o administrador cadastra e aprova; o membro consulta. A regra vale na tela, na API e no banco.
+- Testei a recuperação: restaurei o backup em outro banco e conferi as 41 tabelas, os vínculos e os saldos.
+- Feito com TypeScript, React, Fastify, PostgreSQL, Docker e Playwright.
+
+</details>
+
+[**Ver o código e as decisões técnicas**](https://github.com/Guga-Nascimento/gestao-obras-erp)
+
+*Funciona em ambiente local. As telas usam dados fictícios.*
+
 ## Experiência
 
 **Citel, desenvolvimento de integrações**, set. de 2026 – o momento
@@ -27,31 +53,7 @@ Faço sistemas diferentes conversarem: loja virtual, ERP, banco de dados e autom
 
 <p><img src="assets/tecnologias.svg" width="100%" alt="ERP corporativo, em produção de 2022 a 2025: Progress OpenEdge, TOTVS Datasul, PO-UI e Angular. Integrações, em produção hoje: n8n, JavaScript, APIs REST e SQL. Aplicações web, em produto próprio: TypeScript, React, Fastify, PostgreSQL e Docker. Back-end Java, no trabalho e em projetos: Java 17, Spring Boot, JPA, OAuth2 e JWT."></p>
 
-## Projetos
-
-### Gestão de Obras
-
-ERP para construtoras, do orçamento ao pagamento. O gestor compara cotações, emite pedidos, mede contratos e acompanha o saldo de cada obra sem contar a mesma despesa duas vezes.
-
-- **Dados de cada empresa isolados no próprio banco.** O PostgreSQL recusa o acesso a dados de outra empresa, mesmo que a API erre.
-- **Sem cobrança duplicada.** Se dois envios iguais chegam ao mesmo tempo, só um documento é criado.
-- **230 testes automatizados na API**, com casos de concorrência, permissões e isolamento entre empresas.
-
-<p><img src="assets/gestao-de-obras.png" width="100%" alt="Painel financeiro do Gestão de Obras com contas a pagar, pagamentos realizados e saldo das contas"></p>
-
-<details>
-<summary><strong>Ver a comparação de cotações e as decisões técnicas</strong></summary>
-<br>
-
-<p><img src="assets/comparativo-cotacoes.png" width="100%" alt="Comparativo de duas cotações de materiais com frete, desconto e prazo de entrega"></p>
-
-- Dois papéis de acesso: o administrador cadastra e aprova; o membro consulta. A regra vale na tela, na API e no banco.
-- Testei a recuperação: restaurei o backup em outro banco e conferi as 41 tabelas, os vínculos e os saldos.
-- Feito com TypeScript, React, Fastify, PostgreSQL, Docker e Playwright.
-
-</details>
-
-*Funciona em ambiente local. O código é privado, e as telas usam dados fictícios.*
+## Outros projetos
 
 ### Monitoramento de integrações
 
