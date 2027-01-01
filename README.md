@@ -2,7 +2,7 @@
 
 Faço sistemas diferentes conversarem: loja virtual, ERP, banco de dados e automações. A animação acima resume um caso real. O pedido estava pago na loja e não chegava ao ERP. Segui o caminho dele da resposta da API até o banco, encontrei a falha no mapeamento da forma de pagamento e conferi a entrada do primeiro pedido depois da correção.
 
-**Busco uma posição de desenvolvedor pleno ou sênior em integrações, ERP ou back-end.** Moro em Ribeirão Preto, SP.
+**Busco uma posição de desenvolvedor pleno ou sênior em integrações ou back-end, com Java, n8n, Angular e APIs.** Moro em Ribeirão Preto, SP.
 
 [**LinkedIn**](https://www.linkedin.com/in/guga-nascimento) &nbsp;|&nbsp; [**guganascimento001@gmail.com**](mailto:guganascimento001@gmail.com)
 
@@ -35,15 +35,16 @@ ERP para construtoras, do orçamento ao pagamento. O gestor compara cotações, 
 ## Experiência
 
 **Citel, desenvolvimento de integrações**, set. de 2026 – o momento
-<br>Integro ERP e e-commerce: produtos, preços, estoque, pedidos e cancelamentos. Trabalho com n8n, JavaScript, APIs e SQL.
+<br>Integro ERP e e-commerce: produtos, preços, estoque, pedidos e cancelamentos. Trabalho com n8n, JavaScript, APIs REST, SQL e Java.
 
-**Consultoria, projetos TOTVS Datasul**, mai. de 2022 – dez. de 2025
-<br>Desenvolvi em Progress OpenEdge, com telas em Angular e PO-UI. Entreguei de ponta a ponta a integração entre uma plataforma de cadastro de materiais e o Datasul.
+**Consultoria TOTVS Datasul, regime PJ**, mai. de 2022 – dez. de 2025
+<br>Desenvolvi telas em Angular, TypeScript e PO-UI e APIs REST em Progress OpenEdge. Entreguei de ponta a ponta a integração entre uma plataforma de cadastro de materiais e o ERP, e um módulo de inspeção de qualidade com telas, API e tabelas próprias.
 
 ## Problemas que já resolvi
 
 | Desafio | O que fiz |
 | :--- | :--- |
+| **Respeitar o limite de chamadas das APIs** | Projetei um controle por plataforma e por cliente para o erro HTTP 429, com espera e repetição segura. A solução virou padrão nas integrações da empresa. |
 | **Trocar uma integração legada por APIs** | Comparei os cadastros dos dois sistemas, simulei as alterações e liberei uma rotina por vez. |
 | **Impedir que um erro prenda a fila de pedidos** | Implementei intervalos e limites de tentativas, para a operação se recuperar de falhas temporárias. |
 | **Fazer dois sistemas concordarem sobre os dados** | Identifiquei campos definidos como número em um contrato e esperados como texto no outro, e apoiei a equipe parceira na correção. |
@@ -83,21 +84,21 @@ API de comércio eletrônico em Java 17 e Spring Boot 4, com catálogo paginado,
 
 | Curso | Instituição | Período |
 | :--- | :--- | :--- |
-| Pós-graduação em Engenharia de Software | Faculdade Metropolitana | set. de 2025 – set. de 2026 |
-| Pós-graduação em Administração de Banco de Dados | Faculdade Metropolitana | out. de 2024 – ago. de 2025 |
-| Pós-graduação em Ciência de Dados e Big Data Analytics | Faculdade Metropolitana | out. de 2024 – ago. de 2025 |
-| Análise e Desenvolvimento de Sistemas | Estácio | out. de 2021 – fev. de 2024 |
+| Pós-graduação em Engenharia de Software | Faculdade Metropolitana | ago. de 2025 – ago. de 2026 |
+| Pós-graduação em Administração de Banco de Dados | Faculdade Metropolitana | ago. de 2024 – ago. de 2025 |
+| Pós-graduação em Ciência de Dados e Big Data Analytics | Faculdade Metropolitana | ago. de 2024 – ago. de 2025 |
+| Análise e Desenvolvimento de Sistemas | Estácio | out. de 2021 – abr. de 2024 |
 
 ## Certificados
 
 | Curso | Emissão | Carga horária |
 | :--- | :--- | :--- |
-| [Intensivão Progress](https://inovacademia.curseduca.pro/verify/0699613702f50fc12f0832d5b8b476b05974cda8), InovAcademia | nov. de 2025 | 8 h |
-| [Criando API REST no TOTVS Datasul](https://inovacademia.curseduca.pro/verify/10c95b4d00e81b90620f634a095f2dac6e4b0a13), InovAcademia | nov. de 2025 | 7 h |
 | Java Spring Professional, DevSuperior | fev. de 2024 | 120 h |
 | Santander Bootcamp 2023, Backend Java, DIO | set. de 2023 | 88 h |
-| HTML5, CSS, JavaScript e PHP, Estácio | ago. de 2023 | 170 h |
 | Formação Java Developer, DIO | jul. de 2023 | 76 h |
+| HTML5, CSS, JavaScript e PHP, Estácio | ago. de 2023 | 170 h |
+| [Intensivão Progress](https://inovacademia.curseduca.pro/verify/0699613702f50fc12f0832d5b8b476b05974cda8), InovAcademia | nov. de 2025 | 8 h |
+| [Criando API REST no TOTVS Datasul](https://inovacademia.curseduca.pro/verify/10c95b4d00e81b90620f634a095f2dac6e4b0a13), InovAcademia | nov. de 2025 | 7 h |
 
 Também concluí a formação em Progress da InovAcademia, com 140 h.
 
